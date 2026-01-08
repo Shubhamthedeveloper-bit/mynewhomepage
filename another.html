@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<head>
+    <title>Dashboard project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+        }
+        .main{
+            width: 100vw;
+            Display:flex;
+        }
+        .sidebar{
+            border:1px solid #000000;
+            width:20vw;
+            height:auto;
+            background-color: #08080A;
+        }
+        .sidebar h3{
+            padding: 20px;
+            margin-left:20px;
+            font-size:25px;
+            background: linear-gradient(90deg, #7f5cff, #ff4fd8);
+  -webkit-background-clip: text;
+           background-clip: text;
+            color: transparent;
+        }
+        .right-main{
+            width:70%;
+            height: 100%;
+            border:1px solid #000000;
+        }
+        .menu{
+            margin-top: 15px;
+        }
+        .menu button{
+            width:90%;
+            padding:10px;
+            display:block;
+            border:none;
+            margin:5px;
+            text-align: left;
+            border-radius: 10px;
+             background-color: transparent;
+             color: rgb(205, 193, 193);
+             
+        
+        }
+        .userdet-logout-btn{
+            margin-top: 50vh;
+            margin-bottom: 5%;
+            border-radius: 10px 10px 0px 0px;
+            height:auto;
+            width:90%;
+            margin-left: auto;
+            margin-right: auto;
+            border:1px solid #000000;
+            border-bottom: 0px;
+           border-color: whitesmoke;
+
+        }
+        .userdet-logout-btn h4,p{
+            margin-left: 10px;
+            color:white;
+            padding: 5px;
+            
+        }
+        .logout-btn{
+            border:1px solid #000000;
+            width:90%;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px;
+            border-color: whitesmoke;
+            padding:5px;
+        }
+        .right-main{
+            background-color: #0E1423;
+            width:80vw;
+            height:auto;
+        }
+        
+        .menu-item.active {
+  background: linear-gradient(
+    90deg,
+    rgba(127, 92, 255, 0.25),
+    rgba(255, 79, 216, 0.15)
+  );
+  color: #ffffff;
+}
+.right-main{
+    padding: 20px;
+}
+.middle-card{
+    margin-top: 20px;
+    width:95%;
+   
+    height:25%;
+    border-radius: 20px;
+    padding:20px;
+    background: linear-gradient(
+    90deg,
+    rgba(38, 22, 96, 0.25),
+    rgba(137, 11, 205, 0.15)
+  );
+}
+.middle-card-content{
+    display: flex;
+    width:100%;
+}
+.descript{
+    width:50%;
+}
+.point-holder{
+    width:50%;
+    display: flex;
+}
+.points{
+     background-color: #0F121B;
+    margin:10px;
+    border-radius: 5px ;
+     width:80px;
+    height:80px;
+  
+}
+.points p{
+    font-size: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+.points h1{
+    margin-top:16%;
+    color:white;
+    text-align: center;
+}
+.descript h1{
+    font-size: 40px;
+    color:white;
+   margin-left:15px;
+}
+.middle-card-head{
+    display: flex;
+    padding: 20px;
+}
+.middle-card-head button{
+    padding:5px;
+    border-radius: 20px;
+    border: none;
+}
+.middle-card-head p{
+    color:green;
+}
+ .menubuttons{
+     background-color: #0F121B;
+     margin-top: 20px;
+    width:95%;
+    border-radius: 20px;
+    padding:10px;
+ }
+ .menubuttons button{
+    padding: 7px;
+    width: 12%;
+    border-radius: 10px;
+    border: none;
+    background-color:transparent;
+    color: rgb(197, 179, 179);
+    font-weight: bold;
+ }
+ .active{
+    background: linear-gradient(
+    90deg,
+    rgba(127, 92, 255, 0.25),
+    rgba(255, 79, 216, 0.15)
+  );
+  color: #ffffff;
+ }
+ .lower-sec{
+  display: flex;
+ }
+ .lower-sec h2{
+    color: white;
+    margin-top:20px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+ }
+ .upcoming{
+     margin-top: 20px;
+    width:95%;
+    height:35%;
+    border-radius: 20px;
+    padding:20px;
+     background-color: #0F121B;
+ }
+ .fa-wand-magic-sparkles{
+    font-size:30px;
+ }
+ .upcoming p{
+    text-align: center;
+ }
+ .contentwa{
+    margin-top:40px;
+ }
+ .icon-box {
+    margin-top: 20px;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #6a11cb, #9b5cff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+ .lower-sec p{
+    font-size:25px;
+    margin-top: 20px;
+ }
+
+.icon-box i {
+    color: #a016a5;
+    font-size: 20px;
+}
+
+
+
+    </style>
+</head>
+  <body>
+      <div class="main"> 
+         <div class="sidebar">
+           <h3>EdTech Platform</h3>
+           <hr>
+           <div class="menu">
+             <button class="menu-item active"><i class="fa-solid fa-table-columns"></i>&nbsp;&nbsp;&nbsp;Dashboard</button>
+             <button><i class="fa-solid fa-book-open"></i>&nbsp;&nbsp;&nbsp;Courses</button>
+             <button><i class="fa-solid fa-users"></i>&nbsp;&nbsp;&nbsp;Batches</button>
+             <button><i class="fa-solid fa-video"></i>&nbsp;&nbsp;&nbsp;live Classes</button>
+           </div>
+           <div class="userdet-logout-btn">
+              <h4>Shubham</h4>
+              <p>Student</p>
+              <div class="logout-btn">
+                 <h4><i class="fa-solid fa-right-from-bracket"></i>&nbsp;&nbsp;&nbsp;Logout</h4>
+              </div>
+           </div>
+         </div>
+         <div class="right-main">
+            <p><i class="fa-solid fa-arrow-left"></i>&nbsp; Back to Batches</p>
+            <div class="middle-card">
+               <div class="middle-card-head">
+                <button>PREMINUM BATCH</button>
+                <p><i class="fa-solid fa-circle"></i>&nbsp;Active Now</p>
+               </div>
+               <div class="middle-card-content">
+                 <div class="descript">
+                    <h1>Swayam Batch</h1>
+                    <p>Master React Js with real-time mentorship and hands-on projects.</p>
+                 </div>
+                 <div class="point-holder">
+                 <div class="points">
+                    <h1>0</h1>
+                    <p>LIVE</p>
+                 </div>
+                 <div class="points">
+                    <h1>1</h1>
+                    <p>TASKS</p>
+                 </div>
+                 <div class="points">
+                    <h1>2</h1>
+                    <p>TESTS</p>
+                 </div>
+                 <div class="points">
+                    <h1>1</h1>
+                    <p>NOTICES</p>
+                 </div>
+                 </div>
+               </div>
+            </div>
+             <div class="menubuttons">
+              <button class="active"><i class="fa-solid fa-calendar"></i>&nbsp;live & Rec</button>
+               <button><i class="fa-solid fa-bullhorn"></i>&nbsp;Announcements</button>
+               <button><i class="fa-solid fa-cube"></i>&nbsp;Modules</button>
+               <button><i class="fa-solid fa-trophy"></i>&nbsp;challenges</button>
+               <button><i class="fa-solid fa-download"></i>&nbsp;Resources</button>
+               <button><i class="fa-solid fa-code"></i>&nbsp;Test Arena</button>
+             </div>
+             <div class="lower-sec">
+               <div class="icon-box "><i class="fa-solid fa-video"> </i></div>
+               <p> Upcoming Sessions</p>
+             </div>
+             <div class="upcoming">
+                <div class="contentwa">
+              <div style="text-align: center;margin-bottom: 10px;color:rgb(179, 167, 167)"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <p>No upcoming sessions.Time to relax!</p>
+              </div>
+             </div>
+         </div>
+        
+      </div>
+  </body>
+</html>
